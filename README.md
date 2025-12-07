@@ -34,6 +34,13 @@ A FastAPI-based machine learning API for energy power predictions using a traine
 2. **Run the API:**
 
    ```bash
+   chmod +x start.sh
+   ./start.sh
+   ```
+
+   Or manually:
+
+   ```bash
    uvicorn app.api:app --host 0.0.0.0 --port 2326
    ```
 
@@ -91,20 +98,6 @@ A FastAPI-based machine learning API for energy power predictions using a traine
 - Scikit-learn
 - Joblib
 - NumPy
-
-## Model Training
-
-To train or update the model:
-
-```bash
-python train_model.py
-```
-
-To generate synthetic training data:
-
-```bash
-python generate_synthetic_data.py
-```
 
 ## Testing
 
