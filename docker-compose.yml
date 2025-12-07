@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  greenpulse-ai:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: greenpulse-ai
+    ports:
+      - "2326:2326"
+    environment:
+      - PYTHONUNBUFFERED=1
+    restart: unless-stopped
